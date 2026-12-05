@@ -1,0 +1,83 @@
+{
+  "Time": "2026-11-06T17:37:54.5718822+08:00",
+  "TopProcesses": [
+    {
+      "Name": "ChatGPT",
+      "Id": 14768,
+      "CPUPercent": 7.0,
+      "WorkingSetMB": 342.0
+    },
+    {
+      "Name": "ChatGPT",
+      "Id": 12788,
+      "CPUPercent": 3.8,
+      "WorkingSetMB": 513.0
+    },
+    {
+      "Name": "codex-computer-use",
+      "Id": 23172,
+      "CPUPercent": 2.6,
+      "WorkingSetMB": 65.0
+    },
+    {
+      "Name": "ChatGPT",
+      "Id": 17916,
+      "CPUPercent": 1.8,
+      "WorkingSetMB": 132.0
+    },
+    {
+      "Name": "Weixin",
+      "Id": 20356,
+      "CPUPercent": 1.5,
+      "WorkingSetMB": 516.0
+    },
+    {
+      "Name": "PhoneExperienceHost",
+      "Id": 15576,
+      "CPUPercent": 1.0,
+      "WorkingSetMB": 489.0
+    },
+    {
+      "Name": "SOGOUSmartAssistant",
+      "Id": 16448,
+      "CPUPercent": 0.9,
+      "WorkingSetMB": 8.0
+    },
+    {
+      "Name": "explorer",
+      "Id": 9600,
+      "CPUPercent": 0.8,
+      "WorkingSetMB": 277.0
+    },
+    {
+      "Name": "FlClash",
+      "Id": 5596,
+      "CPUPercent": 0.8,
+      "WorkingSetMB": 139.0
+    },
+    {
+      "Name": "pwsh",
+      "Id": 6924,
+      "CPUPercent": 0.7,
+      "WorkingSetMB": 88.0
+    },
+    {
+      "Name": "EXCEL",
+      "Id": 8644,
+      "CPUPercent": 0.6,
+      "WorkingSetMB": 305.0
+    },
+    {
+      "Name": "chrome",
+      "Id": 15248,
+      "CPUPercent": 0.6,
+      "WorkingSetMB": 298.0
+    }
+  ],
+  "Disk": {
+    "PercentDiskTime": 18,
+    "CurrentDiskQueueLength": 0,
+    "AvgDisksecPerTransfer": 0,
+    "DiskBytesPersec": 155189
+  }
+}

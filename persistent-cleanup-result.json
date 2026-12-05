@@ -1,0 +1,18 @@
+{
+  "IsAdmin": true,
+  "FreeBeforeGB": 24.28,
+  "FreeAfterGB": 26.7,
+  "FreedGB": 2.42,
+  "Results": [
+    {
+      "Name": "Persistent user cache redirection",
+      "Success": true,
+      "Detail": "TEMP, TMP, pip, npm, uv and XDG caches now point to D:\\Cache"
+    },
+    {
+      "Name": "Windows component cleanup",
+      "Success": false,
+      "Detail": "DISM exit code 5"
+    }
+  ]
+}

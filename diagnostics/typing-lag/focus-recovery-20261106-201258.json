@@ -1,0 +1,142 @@
+{
+  "Time": "2026-11-06T20:12:54.1251490+08:00",
+  "Processes": [
+    {
+      "Name": "ChsIME",
+      "Id": 12792,
+      "StartTime": "2026-11-06T09:31:29.0586258+08:00",
+      "Responding": true,
+      "CPUSeconds": 0.046875,
+      "WorkingSetMB": 10.0,
+      "Handles": 152,
+      "Threads": 4
+    },
+    {
+      "Name": "ctfmon",
+      "Id": 12440,
+      "StartTime": "2026-11-06T09:31:27.9326126+08:00",
+      "Responding": true,
+      "CPUSeconds": 22.234375,
+      "WorkingSetMB": 32.0,
+      "Handles": 565,
+      "Threads": 15
+    },
+    {
+      "Name": "EXCEL",
+      "Id": 23228,
+      "StartTime": "2026-11-06T19:23:22.7320652+08:00",
+      "Responding": true,
+      "CPUSeconds": 935.890625,
+      "WorkingSetMB": 324.0,
+      "Handles": 1940,
+      "Threads": 51
+    },
+    {
+      "Name": "EXCEL",
+      "Id": 23824,
+      "StartTime": "2026-11-06T19:13:16.7549719+08:00",
+      "Responding": true,
+      "CPUSeconds": 208.8125,
+      "WorkingSetMB": 333.0,
+      "Handles": 1665,
+      "Threads": 45
+    },
+    {
+      "Name": "SogouImeBroker",
+      "Id": 13104,
+      "StartTime": "2026-11-06T09:31:29.3548224+08:00",
+      "Responding": true,
+      "CPUSeconds": 16.796875,
+      "WorkingSetMB": 67.0,
+      "Handles": 609,
+      "Threads": 13
+    },
+    {
+      "Name": "SOGOUSmartAssistant",
+      "Id": 16448,
+      "StartTime": "2026-11-06T09:32:51.9824359+08:00",
+      "Responding": true,
+      "CPUSeconds": 2012.796875,
+      "WorkingSetMB": 19.0,
+      "Handles": 1579,
+      "Threads": 60
+    },
+    {
+      "Name": "SOGOUSmartAssistant",
+      "Id": 16832,
+      "StartTime": "2026-11-06T09:32:54.6816262+08:00",
+      "Responding": true,
+      "CPUSeconds": 463.453125,
+      "WorkingSetMB": 26.0,
+      "Handles": 465,
+      "Threads": 16
+    },
+    {
+      "Name": "TextInputHost",
+      "Id": 14424,
+      "StartTime": "2026-11-06T09:31:34.0933037+08:00",
+      "Responding": true,
+      "CPUSeconds": 16.3125,
+      "WorkingSetMB": 75.0,
+      "Handles": 1055,
+      "Threads": 26
+    },
+    {
+      "Name": "Weixin",
+      "Id": 20356,
+      "StartTime": "2026-11-06T11:37:43.382314+08:00",
+      "Responding": true,
+      "CPUSeconds": 4061.40625,
+      "WorkingSetMB": 545.0,
+      "Handles": 2819,
+      "Threads": 143
+    },
+    {
+      "Name": "Weixin",
+      "Id": 20892,
+      "StartTime": "2026-11-06T11:37:52.7661447+08:00",
+      "Responding": true,
+      "CPUSeconds": 31.515625,
+      "WorkingSetMB": 73.0,
+      "Handles": 259,
+      "Threads": 21
+    },
+    {
+      "Name": "Weixin",
+      "Id": 21152,
+      "StartTime": "2026-11-06T11:37:53.032853+08:00",
+      "Responding": true,
+      "CPUSeconds": 0.328125,
+      "WorkingSetMB": 15.0,
+      "Handles": 248,
+      "Threads": 12
+    },
+    {
+      "Name": "Weixin",
+      "Id": 21360,
+      "StartTime": "2026-11-06T11:37:53.4113689+08:00",
+      "Responding": true,
+      "CPUSeconds": 1.828125,
+      "WorkingSetMB": 19.0,
+      "Handles": 239,
+      "Threads": 8
+    },
+    {
+      "Name": "Weixin",
+      "Id": 21408,
+      "StartTime": "2026-11-06T11:37:53.4979283+08:00",
+      "Responding": true,
+      "CPUSeconds": 18.046875,
+      "WorkingSetMB": 32.0,
+      "Handles": 477,
+      "Threads": 21
+    }
+  ],
+  "Memory": {
+    "FreePhysicalMemory": 6824976,
+    "LastBootUpTime": "2026-11-06T09:30:54.5+08:00"
+  },
+  "CPU": {
+    "PercentProcessorTime": 25
+  }
+}

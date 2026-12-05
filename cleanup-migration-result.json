@@ -1,0 +1,54 @@
+{
+  "Timestamp": "2026-09-09T14:37:21",
+  "IsAdmin": true,
+  "FreeBeforeGB": 2.44,
+  "FreeAfterGB": 15.44,
+  "FreedGB": 13.0,
+  "Actions": [
+    {
+      "Name": "Windows update cache",
+      "Success": true,
+      "Detail": "Removed 6.43 GB"
+    },
+    {
+      "Name": "User and browser caches",
+      "Success": true,
+      "Detail": "Removed 1.28 GB"
+    },
+    {
+      "Name": "Old user temp files",
+      "Success": true,
+      "Detail": "Removed 0.01 GB"
+    },
+    {
+      "Name": "Recycle Bin",
+      "Success": true,
+      "Detail": "Cleared C drive recycle bin"
+    },
+    {
+      "Name": "JianyingPro",
+      "Success": false,
+      "Detail": "You do not have sufficient access rights to perform this operation or the item is hidden, system, or read only."
+    },
+    {
+      "Name": "Weixin program",
+      "Success": true,
+      "Detail": "Moved 0.84 GB to D:\\软件\\微信程序"
+    },
+    {
+      "Name": "FFmpeg",
+      "Success": true,
+      "Detail": "Moved 0.64 GB to D:\\Tools\\FFmpeg"
+    },
+    {
+      "Name": "OfficePLUS Agent uninstall",
+      "Success": true,
+      "Detail": "Uninstaller completed"
+    },
+    {
+      "Name": "OfficePLUS uninstall",
+      "Success": true,
+      "Detail": "Uninstaller completed"
+    }
+  ]
+}

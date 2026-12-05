@@ -1,0 +1,3354 @@
+{
+  "CapturedAt": "2026-10-18T19:51:39.1577750+08:00",
+  "State": "User reports typing lag after extended use; WeChat and Excel slow; Notepad normal in earlier comparison",
+  "Processes": [
+    {
+      "ProcessName": "AggregatorHost",
+      "Id": 8000,
+      "HandleCount": 190,
+      "ThreadCount": 3,
+      "WorkingSetMB": 14.6,
+      "PrivateMemoryMB": 3.6,
+      "CPU": null
+    },
+    {
+      "ProcessName": "AppActions",
+      "Id": 18196,
+      "HandleCount": 353,
+      "ThreadCount": 7,
+      "WorkingSetMB": 39.5,
+      "PrivateMemoryMB": 12.5,
+      "CPU": 2.40625
+    },
+    {
+      "ProcessName": "ApplicationFrameHost",
+      "Id": 5480,
+      "HandleCount": 415,
+      "ThreadCount": 4,
+      "WorkingSetMB": 39.2,
+      "PrivateMemoryMB": 10.6,
+      "CPU": 2.15625
+    },
+    {
+      "ProcessName": "ApsInsSvc",
+      "Id": 4852,
+      "HandleCount": 109,
+      "ThreadCount": 3,
+      "WorkingSetMB": 7.4,
+      "PrivateMemoryMB": 1.5,
+      "CPU": null
+    },
+    {
+      "ProcessName": "audiodg",
+      "Id": 16676,
+      "HandleCount": 275,
+      "ThreadCount": 7,
+      "WorkingSetMB": 20.4,
+      "PrivateMemoryMB": 8.7,
+      "CPU": 0.1875
+    },
+    {
+      "ProcessName": "AutoHotkey64",
+      "Id": 11880,
+      "HandleCount": 165,
+      "ThreadCount": 2,
+      "WorkingSetMB": 14.6,
+      "PrivateMemoryMB": 2.8,
+      "CPU": 0.890625
+    },
+    {
+      "ProcessName": "Bitz Net",
+      "Id": 11556,
+      "HandleCount": 336,
+      "ThreadCount": 16,
+      "WorkingSetMB": 59.8,
+      "PrivateMemoryMB": 139.1,
+      "CPU": 268.890625
+    },
+    {
+      "ProcessName": "Bitz Net",
+      "Id": 13756,
+      "HandleCount": 667,
+      "ThreadCount": 15,
+      "WorkingSetMB": 67.9,
+      "PrivateMemoryMB": 67.1,
+      "CPU": 5.84375
+    },
+    {
+      "ProcessName": "Bitz Net",
+      "Id": 16476,
+      "HandleCount": 305,
+      "ThreadCount": 13,
+      "WorkingSetMB": 44.4,
+      "PrivateMemoryMB": 13.1,
+      "CPU": 23.53125
+    },
+    {
+      "ProcessName": "Bitz Net",
+      "Id": 16652,
+      "HandleCount": 341,
+      "ThreadCount": 22,
+      "WorkingSetMB": 177.7,
+      "PrivateMemoryMB": 143.1,
+      "CPU": 2197.828125
+    },
+    {
+      "ProcessName": "Bitz Net",
+      "Id": 17036,
+      "HandleCount": 1122,
+      "ThreadCount": 41,
+      "WorkingSetMB": 131.8,
+      "PrivateMemoryMB": 98.1,
+      "CPU": 1180.0
+    },
+    {
+      "ProcessName": "Bitz Net",
+      "Id": 17664,
+      "HandleCount": 261,
+      "ThreadCount": 10,
+      "WorkingSetMB": 66.5,
+      "PrivateMemoryMB": 11.8,
+      "CPU": 2.390625
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 2996,
+      "HandleCount": 107,
+      "ThreadCount": 4,
+      "WorkingSetMB": 8.6,
+      "PrivateMemoryMB": 2.1,
+      "CPU": 0.1875
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 5508,
+      "HandleCount": 856,
+      "ThreadCount": 25,
+      "WorkingSetMB": 183.1,
+      "PrivateMemoryMB": 172.6,
+      "CPU": 844.4375
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 6792,
+      "HandleCount": 2508,
+      "ThreadCount": 77,
+      "WorkingSetMB": 391.4,
+      "PrivateMemoryMB": 413.1,
+      "CPU": 4393.9375
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 7084,
+      "HandleCount": 529,
+      "ThreadCount": 25,
+      "WorkingSetMB": 53.4,
+      "PrivateMemoryMB": 35.9,
+      "CPU": 89.53125
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 8940,
+      "HandleCount": 194,
+      "ThreadCount": 11,
+      "WorkingSetMB": 20.2,
+      "PrivateMemoryMB": 9.3,
+      "CPU": 3.21875
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 9536,
+      "HandleCount": 445,
+      "ThreadCount": 25,
+      "WorkingSetMB": 715.6,
+      "PrivateMemoryMB": 752.9,
+      "CPU": 943.796875
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 9744,
+      "HandleCount": 337,
+      "ThreadCount": 20,
+      "WorkingSetMB": 241.7,
+      "PrivateMemoryMB": 252.4,
+      "CPU": 223.265625
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 10132,
+      "HandleCount": 272,
+      "ThreadCount": 18,
+      "WorkingSetMB": 58.4,
+      "PrivateMemoryMB": 24.4,
+      "CPU": 1.734375
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 13300,
+      "HandleCount": 275,
+      "ThreadCount": 18,
+      "WorkingSetMB": 92.2,
+      "PrivateMemoryMB": 74.0,
+      "CPU": 9.875
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 13380,
+      "HandleCount": 401,
+      "ThreadCount": 23,
+      "WorkingSetMB": 112.6,
+      "PrivateMemoryMB": 220.6,
+      "CPU": 21.9375
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 13868,
+      "HandleCount": 252,
+      "ThreadCount": 14,
+      "WorkingSetMB": 21.3,
+      "PrivateMemoryMB": 8.8,
+      "CPU": 2.515625
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 16716,
+      "HandleCount": 248,
+      "ThreadCount": 6,
+      "WorkingSetMB": 11.0,
+      "PrivateMemoryMB": 2.6,
+      "CPU": 0.21875
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 16960,
+      "HandleCount": 294,
+      "ThreadCount": 19,
+      "WorkingSetMB": 49.9,
+      "PrivateMemoryMB": 25.1,
+      "CPU": 1.25
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 18632,
+      "HandleCount": 298,
+      "ThreadCount": 19,
+      "WorkingSetMB": 49.1,
+      "PrivateMemoryMB": 27.2,
+      "CPU": 9.609375
+    },
+    {
+      "ProcessName": "ChatGPT",
+      "Id": 18996,
+      "HandleCount": 224,
+      "ThreadCount": 12,
+      "WorkingSetMB": 26.7,
+      "PrivateMemoryMB": 16.9,
+      "CPU": 0.6875
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 2656,
+      "HandleCount": 1063,
+      "ThreadCount": 24,
+      "WorkingSetMB": 1161.4,
+      "PrivateMemoryMB": 1172.7,
+      "CPU": 225.5625
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 8664,
+      "HandleCount": 278,
+      "ThreadCount": 21,
+      "WorkingSetMB": 67.7,
+      "PrivateMemoryMB": 25.3,
+      "CPU": 0.71875
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 8924,
+      "HandleCount": 300,
+      "ThreadCount": 19,
+      "WorkingSetMB": 77.9,
+      "PrivateMemoryMB": 42.1,
+      "CPU": 1.5
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 9116,
+      "HandleCount": 390,
+      "ThreadCount": 19,
+      "WorkingSetMB": 159.4,
+      "PrivateMemoryMB": 118.2,
+      "CPU": 20.234375
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 11204,
+      "HandleCount": 2324,
+      "ThreadCount": 67,
+      "WorkingSetMB": 293.7,
+      "PrivateMemoryMB": 187.9,
+      "CPU": 855.734375
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 12588,
+      "HandleCount": 391,
+      "ThreadCount": 21,
+      "WorkingSetMB": 188.3,
+      "PrivateMemoryMB": 110.1,
+      "CPU": 7.734375
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 12832,
+      "HandleCount": 179,
+      "ThreadCount": 12,
+      "WorkingSetMB": 18.5,
+      "PrivateMemoryMB": 8.9,
+      "CPU": 0.71875
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 15716,
+      "HandleCount": 364,
+      "ThreadCount": 22,
+      "WorkingSetMB": 94.8,
+      "PrivateMemoryMB": 43.6,
+      "CPU": 1.46875
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 15816,
+      "HandleCount": 235,
+      "ThreadCount": 8,
+      "WorkingSetMB": 9.4,
+      "PrivateMemoryMB": 2.5,
+      "CPU": 0.09375
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 15920,
+      "HandleCount": 407,
+      "ThreadCount": 22,
+      "WorkingSetMB": 48.2,
+      "PrivateMemoryMB": 19.6,
+      "CPU": 77.078125
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 16120,
+      "HandleCount": 209,
+      "ThreadCount": 14,
+      "WorkingSetMB": 31.3,
+      "PrivateMemoryMB": 14.6,
+      "CPU": 0.171875
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 16356,
+      "HandleCount": 454,
+      "ThreadCount": 21,
+      "WorkingSetMB": 216.4,
+      "PrivateMemoryMB": 155.3,
+      "CPU": 11.875
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 17780,
+      "HandleCount": 392,
+      "ThreadCount": 21,
+      "WorkingSetMB": 198.4,
+      "PrivateMemoryMB": 117.3,
+      "CPU": 10.125
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 19028,
+      "HandleCount": 266,
+      "ThreadCount": 20,
+      "WorkingSetMB": 73.1,
+      "PrivateMemoryMB": 45.9,
+      "CPU": 13.546875
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 20812,
+      "HandleCount": 280,
+      "ThreadCount": 22,
+      "WorkingSetMB": 93.7,
+      "PrivateMemoryMB": 44.5,
+      "CPU": 1.96875
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 22732,
+      "HandleCount": 394,
+      "ThreadCount": 26,
+      "WorkingSetMB": 326.2,
+      "PrivateMemoryMB": 249.4,
+      "CPU": 31.34375
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 22868,
+      "HandleCount": 449,
+      "ThreadCount": 19,
+      "WorkingSetMB": 214.2,
+      "PrivateMemoryMB": 154.1,
+      "CPU": 12.765625
+    },
+    {
+      "ProcessName": "chrome",
+      "Id": 25344,
+      "HandleCount": 508,
+      "ThreadCount": 34,
+      "WorkingSetMB": 594.7,
+      "PrivateMemoryMB": 549.0,
+      "CPU": 153.578125
+    },
+    {
+      "ProcessName": "ChsIME",
+      "Id": 352,
+      "HandleCount": 159,
+      "ThreadCount": 4,
+      "WorkingSetMB": 11.0,
+      "PrivateMemoryMB": 1.6,
+      "CPU": null
+    },
+    {
+      "ProcessName": "ChsIME",
+      "Id": 7244,
+      "HandleCount": 146,
+      "ThreadCount": 2,
+      "WorkingSetMB": 10.3,
+      "PrivateMemoryMB": 1.6,
+      "CPU": 0.125
+    },
+    {
+      "ProcessName": "cmd",
+      "Id": 1456,
+      "HandleCount": 133,
+      "ThreadCount": 3,
+      "WorkingSetMB": 8.4,
+      "PrivateMemoryMB": 6.0,
+      "CPU": 0.0625
+    },
+    {
+      "ProcessName": "cmd",
+      "Id": 2880,
+      "HandleCount": 133,
+      "ThreadCount": 3,
+      "WorkingSetMB": 8.2,
+      "PrivateMemoryMB": 5.8,
+      "CPU": 0.078125
+    },
+    {
+      "ProcessName": "cmd",
+      "Id": 7632,
+      "HandleCount": 134,
+      "ThreadCount": 1,
+      "WorkingSetMB": 7.7,
+      "PrivateMemoryMB": 4.0,
+      "CPU": 0.109375
+    },
+    {
+      "ProcessName": "cmd",
+      "Id": 10828,
+      "HandleCount": 135,
+      "ThreadCount": 3,
+      "WorkingSetMB": 8.1,
+      "PrivateMemoryMB": 5.8,
+      "CPU": 0.0625
+    },
+    {
+      "ProcessName": "cmd",
+      "Id": 16216,
+      "HandleCount": 134,
+      "ThreadCount": 1,
+      "WorkingSetMB": 7.7,
+      "PrivateMemoryMB": 4.0,
+      "CPU": 0.09375
+    },
+    {
+      "ProcessName": "cmd",
+      "Id": 18636,
+      "HandleCount": 133,
+      "ThreadCount": 1,
+      "WorkingSetMB": 6.6,
+      "PrivateMemoryMB": 3.8,
+      "CPU": 0.046875
+    },
+    {
+      "ProcessName": "cmd",
+      "Id": 19692,
+      "HandleCount": 134,
+      "ThreadCount": 1,
+      "WorkingSetMB": 5.9,
+      "PrivateMemoryMB": 3.8,
+      "CPU": 0.078125
+    },
+    {
+      "ProcessName": "cmd",
+      "Id": 21152,
+      "HandleCount": 134,
+      "ThreadCount": 1,
+      "WorkingSetMB": 5.9,
+      "PrivateMemoryMB": 3.8,
+      "CPU": 0.09375
+    },
+    {
+      "ProcessName": "cmd",
+      "Id": 21176,
+      "HandleCount": 133,
+      "ThreadCount": 1,
+      "WorkingSetMB": 6.0,
+      "PrivateMemoryMB": 3.8,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "cmd",
+      "Id": 22396,
+      "HandleCount": 135,
+      "ThreadCount": 3,
+      "WorkingSetMB": 8.2,
+      "PrivateMemoryMB": 6.0,
+      "CPU": 0.0625
+    },
+    {
+      "ProcessName": "cmd",
+      "Id": 22692,
+      "HandleCount": 134,
+      "ThreadCount": 3,
+      "WorkingSetMB": 8.1,
+      "PrivateMemoryMB": 5.8,
+      "CPU": 0.0625
+    },
+    {
+      "ProcessName": "cmd",
+      "Id": 24252,
+      "HandleCount": 134,
+      "ThreadCount": 3,
+      "WorkingSetMB": 8.2,
+      "PrivateMemoryMB": 6.0,
+      "CPU": 0.046875
+    },
+    {
+      "ProcessName": "codex",
+      "Id": 9700,
+      "HandleCount": 365,
+      "ThreadCount": 14,
+      "WorkingSetMB": 83.1,
+      "PrivateMemoryMB": 7.2,
+      "CPU": 21.890625
+    },
+    {
+      "ProcessName": "codex",
+      "Id": 16900,
+      "HandleCount": 749,
+      "ThreadCount": 151,
+      "WorkingSetMB": 267.2,
+      "PrivateMemoryMB": 248.2,
+      "CPU": 249.34375
+    },
+    {
+      "ProcessName": "codex-code-mode-host",
+      "Id": 16624,
+      "HandleCount": 184,
+      "ThreadCount": 11,
+      "WorkingSetMB": 39.5,
+      "PrivateMemoryMB": 17.5,
+      "CPU": 2.25
+    },
+    {
+      "ProcessName": "codex-computer-use-swift",
+      "Id": 14720,
+      "HandleCount": 365,
+      "ThreadCount": 31,
+      "WorkingSetMB": 28.2,
+      "PrivateMemoryMB": 10.5,
+      "CPU": 8.3125
+    },
+    {
+      "ProcessName": "codex-windows-sandbox-service",
+      "Id": 16572,
+      "HandleCount": 193,
+      "ThreadCount": 5,
+      "WorkingSetMB": 28.9,
+      "PrivateMemoryMB": 2.2,
+      "CPU": null
+    },
+    {
+      "ProcessName": "com.vortex.helper",
+      "Id": 17240,
+      "HandleCount": 464,
+      "ThreadCount": 35,
+      "WorkingSetMB": 47.0,
+      "PrivateMemoryMB": 34.5,
+      "CPU": 511.359375
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 2584,
+      "HandleCount": 97,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.7,
+      "PrivateMemoryMB": 1.1,
+      "CPU": 0.046875
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 4188,
+      "HandleCount": 97,
+      "ThreadCount": 3,
+      "WorkingSetMB": 7.7,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 4868,
+      "HandleCount": 99,
+      "ThreadCount": 3,
+      "WorkingSetMB": 7.5,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.015625
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 7544,
+      "HandleCount": 97,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.8,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 8248,
+      "HandleCount": 99,
+      "ThreadCount": 4,
+      "WorkingSetMB": 7.6,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.015625
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 9524,
+      "HandleCount": 97,
+      "ThreadCount": 3,
+      "WorkingSetMB": 7.7,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 10536,
+      "HandleCount": 97,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.2,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.078125
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 11640,
+      "HandleCount": 99,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.5,
+      "PrivateMemoryMB": 1.1,
+      "CPU": 0.046875
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 12824,
+      "HandleCount": 99,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.0,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 12896,
+      "HandleCount": 97,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.3,
+      "PrivateMemoryMB": 1.1,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 12964,
+      "HandleCount": 97,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.3,
+      "PrivateMemoryMB": 1.1,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 13760,
+      "HandleCount": 97,
+      "ThreadCount": 3,
+      "WorkingSetMB": 7.7,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.015625
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 14384,
+      "HandleCount": 97,
+      "ThreadCount": 4,
+      "WorkingSetMB": 7.8,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.046875
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 14724,
+      "HandleCount": 99,
+      "ThreadCount": 2,
+      "WorkingSetMB": 6.9,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.171875
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 16884,
+      "HandleCount": 97,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.2,
+      "PrivateMemoryMB": 1.1,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 17272,
+      "HandleCount": 99,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.0,
+      "PrivateMemoryMB": 1.1,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 17532,
+      "HandleCount": 99,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.0,
+      "PrivateMemoryMB": 1.1,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 17644,
+      "HandleCount": 97,
+      "ThreadCount": 4,
+      "WorkingSetMB": 7.8,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 17732,
+      "HandleCount": 97,
+      "ThreadCount": 3,
+      "WorkingSetMB": 7.7,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.046875
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 17916,
+      "HandleCount": 99,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.0,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.0625
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 18400,
+      "HandleCount": 97,
+      "ThreadCount": 3,
+      "WorkingSetMB": 7.7,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 18796,
+      "HandleCount": 99,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.0,
+      "PrivateMemoryMB": 1.1,
+      "CPU": 0.015625
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 19220,
+      "HandleCount": 97,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.2,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.078125
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 20652,
+      "HandleCount": 99,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.0,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.09375
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 21408,
+      "HandleCount": 97,
+      "ThreadCount": 3,
+      "WorkingSetMB": 7.7,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.046875
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 22332,
+      "HandleCount": 97,
+      "ThreadCount": 4,
+      "WorkingSetMB": 7.8,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.0625
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 23864,
+      "HandleCount": 99,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.1,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.015625
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 24456,
+      "HandleCount": 99,
+      "ThreadCount": 4,
+      "WorkingSetMB": 7.6,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.046875
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 24768,
+      "HandleCount": 97,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.7,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 25200,
+      "HandleCount": 99,
+      "ThreadCount": 3,
+      "WorkingSetMB": 7.5,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 25416,
+      "HandleCount": 97,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.3,
+      "PrivateMemoryMB": 1.1,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "conhost",
+      "Id": 26068,
+      "HandleCount": 96,
+      "ThreadCount": 3,
+      "WorkingSetMB": 7.7,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "crashpad_handler",
+      "Id": 5312,
+      "HandleCount": 240,
+      "ThreadCount": 7,
+      "WorkingSetMB": 11.3,
+      "PrivateMemoryMB": 2.1,
+      "CPU": 0.21875
+    },
+    {
+      "ProcessName": "CrossDeviceResume",
+      "Id": 10576,
+      "HandleCount": 463,
+      "ThreadCount": 10,
+      "WorkingSetMB": 41.8,
+      "PrivateMemoryMB": 11.7,
+      "CPU": 1.46875
+    },
+    {
+      "ProcessName": "CrossDeviceService",
+      "Id": 10936,
+      "HandleCount": 853,
+      "ThreadCount": 17,
+      "WorkingSetMB": 103.3,
+      "PrivateMemoryMB": 24.6,
+      "CPU": 15.75
+    },
+    {
+      "ProcessName": "csrss",
+      "Id": 1032,
+      "HandleCount": 914,
+      "ThreadCount": 14,
+      "WorkingSetMB": 6.5,
+      "PrivateMemoryMB": 2.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "csrss",
+      "Id": 1128,
+      "HandleCount": 1222,
+      "ThreadCount": 15,
+      "WorkingSetMB": 7.9,
+      "PrivateMemoryMB": 3.1,
+      "CPU": null
+    },
+    {
+      "ProcessName": "ctfmon",
+      "Id": 13044,
+      "HandleCount": 801,
+      "ThreadCount": 18,
+      "WorkingSetMB": 41.7,
+      "PrivateMemoryMB": 11.3,
+      "CPU": 43.265625
+    },
+    {
+      "ProcessName": "dasHost",
+      "Id": 8340,
+      "HandleCount": 401,
+      "ThreadCount": 16,
+      "WorkingSetMB": 17.4,
+      "PrivateMemoryMB": 4.6,
+      "CPU": null
+    },
+    {
+      "ProcessName": "dasHost",
+      "Id": 22336,
+      "HandleCount": 247,
+      "ThreadCount": 2,
+      "WorkingSetMB": 13.2,
+      "PrivateMemoryMB": 2.6,
+      "CPU": null
+    },
+    {
+      "ProcessName": "DAX3API",
+      "Id": 4928,
+      "HandleCount": 373,
+      "ThreadCount": 9,
+      "WorkingSetMB": 35.9,
+      "PrivateMemoryMB": 27.2,
+      "CPU": null
+    },
+    {
+      "ProcessName": "DefenderAiPlatformHost",
+      "Id": 13872,
+      "HandleCount": 95,
+      "ThreadCount": 1,
+      "WorkingSetMB": 6.1,
+      "PrivateMemoryMB": 1.2,
+      "CPU": null
+    },
+    {
+      "ProcessName": "DefenderSessionHelper",
+      "Id": 12116,
+      "HandleCount": 65,
+      "ThreadCount": 2,
+      "WorkingSetMB": 5.8,
+      "PrivateMemoryMB": 1.1,
+      "CPU": 0.109375
+    },
+    {
+      "ProcessName": "dwm",
+      "Id": 1800,
+      "HandleCount": 2945,
+      "ThreadCount": 20,
+      "WorkingSetMB": 121.8,
+      "PrivateMemoryMB": 139.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "esif_uf",
+      "Id": 4988,
+      "HandleCount": 122,
+      "ThreadCount": 4,
+      "WorkingSetMB": 7.3,
+      "PrivateMemoryMB": 1.7,
+      "CPU": null
+    },
+    {
+      "ProcessName": "EvtEng",
+      "Id": 4112,
+      "HandleCount": 345,
+      "ThreadCount": 17,
+      "WorkingSetMB": 16.6,
+      "PrivateMemoryMB": 5.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "EXCEL",
+      "Id": 15896,
+      "HandleCount": 2007,
+      "ThreadCount": 50,
+      "WorkingSetMB": 323.4,
+      "PrivateMemoryMB": 192.1,
+      "CPU": 740.25
+    },
+    {
+      "ProcessName": "explorer",
+      "Id": 9076,
+      "HandleCount": 4661,
+      "ThreadCount": 97,
+      "WorkingSetMB": 303.8,
+      "PrivateMemoryMB": 167.2,
+      "CPU": 6421.921875
+    },
+    {
+      "ProcessName": "FlClash",
+      "Id": 7312,
+      "HandleCount": 935,
+      "ThreadCount": 30,
+      "WorkingSetMB": 168.2,
+      "PrivateMemoryMB": 180.0,
+      "CPU": 3100.125
+    },
+    {
+      "ProcessName": "FlClashCore",
+      "Id": 13936,
+      "HandleCount": 881,
+      "ThreadCount": 77,
+      "WorkingSetMB": 50.7,
+      "PrivateMemoryMB": 39.3,
+      "CPU": 391.078125
+    },
+    {
+      "ProcessName": "fontdrvhost",
+      "Id": 1476,
+      "HandleCount": 44,
+      "ThreadCount": 5,
+      "WorkingSetMB": 4.4,
+      "PrivateMemoryMB": 2.2,
+      "CPU": null
+    },
+    {
+      "ProcessName": "fontdrvhost",
+      "Id": 1484,
+      "HandleCount": 44,
+      "ThreadCount": 5,
+      "WorkingSetMB": 37.2,
+      "PrivateMemoryMB": 8.7,
+      "CPU": null
+    },
+    {
+      "ProcessName": "ibmpmsvc",
+      "Id": 5088,
+      "HandleCount": 128,
+      "ThreadCount": 7,
+      "WorkingSetMB": 7.7,
+      "PrivateMemoryMB": 1.7,
+      "CPU": null
+    },
+    {
+      "ProcessName": "Idle",
+      "Id": 0,
+      "HandleCount": 0,
+      "ThreadCount": 24,
+      "WorkingSetMB": 0.0,
+      "PrivateMemoryMB": 0.1,
+      "CPU": null
+    },
+    {
+      "ProcessName": "igfxCUIService",
+      "Id": 4064,
+      "HandleCount": 187,
+      "ThreadCount": 4,
+      "WorkingSetMB": 11.9,
+      "PrivateMemoryMB": 2.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "igfxEM",
+      "Id": 3764,
+      "HandleCount": 697,
+      "ThreadCount": 31,
+      "WorkingSetMB": 33.0,
+      "PrivateMemoryMB": 8.3,
+      "CPU": 10.15625
+    },
+    {
+      "ProcessName": "IntelAudioService",
+      "Id": 5172,
+      "HandleCount": 427,
+      "ThreadCount": 13,
+      "WorkingSetMB": 25.1,
+      "PrivateMemoryMB": 25.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "IntelCpHDCPSvc",
+      "Id": 5124,
+      "HandleCount": 174,
+      "ThreadCount": 3,
+      "WorkingSetMB": 10.0,
+      "PrivateMemoryMB": 1.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "IntelCpHeciSvc",
+      "Id": 6644,
+      "HandleCount": 152,
+      "ThreadCount": 3,
+      "WorkingSetMB": 9.5,
+      "PrivateMemoryMB": 1.7,
+      "CPU": null
+    },
+    {
+      "ProcessName": "jhi_service",
+      "Id": 5224,
+      "HandleCount": 146,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.9,
+      "PrivateMemoryMB": 1.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "ksgdiskservice",
+      "Id": 5164,
+      "HandleCount": 148,
+      "ThreadCount": 4,
+      "WorkingSetMB": 7.5,
+      "PrivateMemoryMB": 1.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "Lenovo.Modern.ImController",
+      "Id": 4204,
+      "HandleCount": 1114,
+      "ThreadCount": 34,
+      "WorkingSetMB": 57.6,
+      "PrivateMemoryMB": 34.0,
+      "CPU": null
+    },
+    {
+      "ProcessName": "Lenovo.Modern.ImController.PluginHost.Device",
+      "Id": 18264,
+      "HandleCount": 649,
+      "ThreadCount": 14,
+      "WorkingSetMB": 53.2,
+      "PrivateMemoryMB": 27.9,
+      "CPU": 2.796875
+    },
+    {
+      "ProcessName": "Lenovo.Modern.ImController.PluginHost.Device",
+      "Id": 19260,
+      "HandleCount": 623,
+      "ThreadCount": 14,
+      "WorkingSetMB": 54.6,
+      "PrivateMemoryMB": 32.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "Lenovo.Modern.ImController.PluginHost.Device",
+      "Id": 21868,
+      "HandleCount": 571,
+      "ThreadCount": 13,
+      "WorkingSetMB": 42.7,
+      "PrivateMemoryMB": 23.2,
+      "CPU": null
+    },
+    {
+      "ProcessName": "LITSSvc",
+      "Id": 5256,
+      "HandleCount": 384,
+      "ThreadCount": 10,
+      "WorkingSetMB": 15.8,
+      "PrivateMemoryMB": 5.1,
+      "CPU": null
+    },
+    {
+      "ProcessName": "LITSSvc",
+      "Id": 24048,
+      "HandleCount": 167,
+      "ThreadCount": 4,
+      "WorkingSetMB": 11.3,
+      "PrivateMemoryMB": 2.1,
+      "CPU": 0.078125
+    },
+    {
+      "ProcessName": "LMS",
+      "Id": 19364,
+      "HandleCount": 313,
+      "ThreadCount": 5,
+      "WorkingSetMB": 16.1,
+      "PrivateMemoryMB": 4.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "LockApp",
+      "Id": 6276,
+      "HandleCount": 570,
+      "ThreadCount": 12,
+      "WorkingSetMB": 63.1,
+      "PrivateMemoryMB": 14.9,
+      "CPU": 1.0
+    },
+    {
+      "ProcessName": "LsaIso",
+      "Id": 1300,
+      "HandleCount": 65,
+      "ThreadCount": 3,
+      "WorkingSetMB": 4.1,
+      "PrivateMemoryMB": 1.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "lsass",
+      "Id": 1308,
+      "HandleCount": 1753,
+      "ThreadCount": 12,
+      "WorkingSetMB": 34.1,
+      "PrivateMemoryMB": 11.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "Memory Compression",
+      "Id": 3936,
+      "HandleCount": 0,
+      "ThreadCount": 54,
+      "WorkingSetMB": 334.3,
+      "PrivateMemoryMB": 2.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "MoNotificationUx",
+      "Id": 18960,
+      "HandleCount": 176,
+      "ThreadCount": 1,
+      "WorkingSetMB": 13.5,
+      "PrivateMemoryMB": 2.4,
+      "CPU": 0.078125
+    },
+    {
+      "ProcessName": "MpDefenderCoreService",
+      "Id": 5324,
+      "HandleCount": 582,
+      "ThreadCount": 17,
+      "WorkingSetMB": 25.5,
+      "PrivateMemoryMB": 13.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 2132,
+      "HandleCount": 410,
+      "ThreadCount": 18,
+      "WorkingSetMB": 1.8,
+      "PrivateMemoryMB": 124.0,
+      "CPU": 27.46875
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 2564,
+      "HandleCount": 359,
+      "ThreadCount": 20,
+      "WorkingSetMB": 8.6,
+      "PrivateMemoryMB": 11.8,
+      "CPU": 4.453125
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 4236,
+      "HandleCount": 1583,
+      "ThreadCount": 65,
+      "WorkingSetMB": 18.1,
+      "PrivateMemoryMB": 67.2,
+      "CPU": 3372.140625
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 5568,
+      "HandleCount": 414,
+      "ThreadCount": 17,
+      "WorkingSetMB": 2.3,
+      "PrivateMemoryMB": 26.2,
+      "CPU": 4.25
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 5624,
+      "HandleCount": 180,
+      "ThreadCount": 9,
+      "WorkingSetMB": 15.9,
+      "PrivateMemoryMB": 2.9,
+      "CPU": 0.375
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 7784,
+      "HandleCount": 187,
+      "ThreadCount": 12,
+      "WorkingSetMB": 16.2,
+      "PrivateMemoryMB": 3.0,
+      "CPU": 0.09375
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 9316,
+      "HandleCount": 1567,
+      "ThreadCount": 58,
+      "WorkingSetMB": 142.5,
+      "PrivateMemoryMB": 65.2,
+      "CPU": 2429.4375
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 9476,
+      "HandleCount": 255,
+      "ThreadCount": 17,
+      "WorkingSetMB": 11.9,
+      "PrivateMemoryMB": 20.1,
+      "CPU": 0.359375
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 10364,
+      "HandleCount": 177,
+      "ThreadCount": 9,
+      "WorkingSetMB": 0.0,
+      "PrivateMemoryMB": 7.2,
+      "CPU": 0.125
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 11068,
+      "HandleCount": 361,
+      "ThreadCount": 21,
+      "WorkingSetMB": 43.1,
+      "PrivateMemoryMB": 12.3,
+      "CPU": 32.65625
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 11908,
+      "HandleCount": 459,
+      "ThreadCount": 17,
+      "WorkingSetMB": 47.2,
+      "PrivateMemoryMB": 40.6,
+      "CPU": 2.09375
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 12404,
+      "HandleCount": 186,
+      "ThreadCount": 9,
+      "WorkingSetMB": 21.8,
+      "PrivateMemoryMB": 7.4,
+      "CPU": 0.296875
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 12504,
+      "HandleCount": 319,
+      "ThreadCount": 20,
+      "WorkingSetMB": 95.0,
+      "PrivateMemoryMB": 74.0,
+      "CPU": 20.75
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 15028,
+      "HandleCount": 178,
+      "ThreadCount": 8,
+      "WorkingSetMB": 16.1,
+      "PrivateMemoryMB": 2.8,
+      "CPU": 0.390625
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 17656,
+      "HandleCount": 385,
+      "ThreadCount": 14,
+      "WorkingSetMB": 1.1,
+      "PrivateMemoryMB": 23.7,
+      "CPU": 0.3125
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 18360,
+      "HandleCount": 190,
+      "ThreadCount": 10,
+      "WorkingSetMB": 0.9,
+      "PrivateMemoryMB": 10.6,
+      "CPU": 1.0
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 20180,
+      "HandleCount": 313,
+      "ThreadCount": 22,
+      "WorkingSetMB": 0.9,
+      "PrivateMemoryMB": 10.8,
+      "CPU": 0.296875
+    },
+    {
+      "ProcessName": "msedgewebview2",
+      "Id": 24772,
+      "HandleCount": 1532,
+      "ThreadCount": 62,
+      "WorkingSetMB": 12.3,
+      "PrivateMemoryMB": 64.4,
+      "CPU": 6.921875
+    },
+    {
+      "ProcessName": "MsMpEng",
+      "Id": 5572,
+      "HandleCount": 1398,
+      "ThreadCount": 51,
+      "WorkingSetMB": 387.0,
+      "PrivateMemoryMB": 437.5,
+      "CPU": null
+    },
+    {
+      "ProcessName": "MSPCManagerService",
+      "Id": 8828,
+      "HandleCount": 1048,
+      "ThreadCount": 34,
+      "WorkingSetMB": 135.6,
+      "PrivateMemoryMB": 55.2,
+      "CPU": 197.421875
+    },
+    {
+      "ProcessName": "NgcIso",
+      "Id": 5984,
+      "HandleCount": 58,
+      "ThreadCount": 3,
+      "WorkingSetMB": 4.5,
+      "PrivateMemoryMB": 1.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "NisSrv",
+      "Id": 14508,
+      "HandleCount": 235,
+      "ThreadCount": 10,
+      "WorkingSetMB": 15.3,
+      "PrivateMemoryMB": 5.0,
+      "CPU": null
+    },
+    {
+      "ProcessName": "node",
+      "Id": 2480,
+      "HandleCount": 217,
+      "ThreadCount": 10,
+      "WorkingSetMB": 39.3,
+      "PrivateMemoryMB": 28.2,
+      "CPU": 0.671875
+    },
+    {
+      "ProcessName": "node",
+      "Id": 2660,
+      "HandleCount": 225,
+      "ThreadCount": 13,
+      "WorkingSetMB": 53.4,
+      "PrivateMemoryMB": 21.5,
+      "CPU": 0.1875
+    },
+    {
+      "ProcessName": "node",
+      "Id": 2868,
+      "HandleCount": 219,
+      "ThreadCount": 14,
+      "WorkingSetMB": 42.5,
+      "PrivateMemoryMB": 114.2,
+      "CPU": 1.4375
+    },
+    {
+      "ProcessName": "node",
+      "Id": 3452,
+      "HandleCount": 223,
+      "ThreadCount": 10,
+      "WorkingSetMB": 43.7,
+      "PrivateMemoryMB": 20.9,
+      "CPU": 0.21875
+    },
+    {
+      "ProcessName": "node",
+      "Id": 3496,
+      "HandleCount": 219,
+      "ThreadCount": 14,
+      "WorkingSetMB": 109.7,
+      "PrivateMemoryMB": 113.8,
+      "CPU": 1.796875
+    },
+    {
+      "ProcessName": "node",
+      "Id": 7096,
+      "HandleCount": 224,
+      "ThreadCount": 13,
+      "WorkingSetMB": 54.1,
+      "PrivateMemoryMB": 21.8,
+      "CPU": 0.21875
+    },
+    {
+      "ProcessName": "node",
+      "Id": 9204,
+      "HandleCount": 224,
+      "ThreadCount": 10,
+      "WorkingSetMB": 39.1,
+      "PrivateMemoryMB": 20.7,
+      "CPU": 0.265625
+    },
+    {
+      "ProcessName": "node",
+      "Id": 15268,
+      "HandleCount": 217,
+      "ThreadCount": 10,
+      "WorkingSetMB": 59.0,
+      "PrivateMemoryMB": 27.9,
+      "CPU": 0.703125
+    },
+    {
+      "ProcessName": "node",
+      "Id": 16596,
+      "HandleCount": 218,
+      "ThreadCount": 16,
+      "WorkingSetMB": 109.7,
+      "PrivateMemoryMB": 113.0,
+      "CPU": 1.4375
+    },
+    {
+      "ProcessName": "node",
+      "Id": 19156,
+      "HandleCount": 216,
+      "ThreadCount": 10,
+      "WorkingSetMB": 43.4,
+      "PrivateMemoryMB": 29.7,
+      "CPU": 0.359375
+    },
+    {
+      "ProcessName": "node",
+      "Id": 20740,
+      "HandleCount": 214,
+      "ThreadCount": 12,
+      "WorkingSetMB": 79.2,
+      "PrivateMemoryMB": 52.7,
+      "CPU": 0.78125
+    },
+    {
+      "ProcessName": "node",
+      "Id": 22684,
+      "HandleCount": 224,
+      "ThreadCount": 10,
+      "WorkingSetMB": 52.1,
+      "PrivateMemoryMB": 21.2,
+      "CPU": 0.359375
+    },
+    {
+      "ProcessName": "node",
+      "Id": 23920,
+      "HandleCount": 223,
+      "ThreadCount": 12,
+      "WorkingSetMB": 52.4,
+      "PrivateMemoryMB": 20.5,
+      "CPU": 0.296875
+    },
+    {
+      "ProcessName": "node",
+      "Id": 24392,
+      "HandleCount": 219,
+      "ThreadCount": 17,
+      "WorkingSetMB": 138.8,
+      "PrivateMemoryMB": 177.8,
+      "CPU": 1.125
+    },
+    {
+      "ProcessName": "node",
+      "Id": 24440,
+      "HandleCount": 217,
+      "ThreadCount": 13,
+      "WorkingSetMB": 69.1,
+      "PrivateMemoryMB": 45.5,
+      "CPU": 0.390625
+    },
+    {
+      "ProcessName": "node",
+      "Id": 24876,
+      "HandleCount": 216,
+      "ThreadCount": 12,
+      "WorkingSetMB": 59.9,
+      "PrivateMemoryMB": 29.2,
+      "CPU": 0.625
+    },
+    {
+      "ProcessName": "node",
+      "Id": 25400,
+      "HandleCount": 218,
+      "ThreadCount": 14,
+      "WorkingSetMB": 47.1,
+      "PrivateMemoryMB": 113.9,
+      "CPU": 1.109375
+    },
+    {
+      "ProcessName": "node",
+      "Id": 25692,
+      "HandleCount": 218,
+      "ThreadCount": 13,
+      "WorkingSetMB": 68.9,
+      "PrivateMemoryMB": 45.5,
+      "CPU": 0.3125
+    },
+    {
+      "ProcessName": "node_repl",
+      "Id": 2900,
+      "HandleCount": 150,
+      "ThreadCount": 14,
+      "WorkingSetMB": 10.8,
+      "PrivateMemoryMB": 2.7,
+      "CPU": 0.125
+    },
+    {
+      "ProcessName": "node_repl",
+      "Id": 3296,
+      "HandleCount": 148,
+      "ThreadCount": 12,
+      "WorkingSetMB": 9.6,
+      "PrivateMemoryMB": 2.5,
+      "CPU": 0.203125
+    },
+    {
+      "ProcessName": "node_repl",
+      "Id": 3360,
+      "HandleCount": 150,
+      "ThreadCount": 14,
+      "WorkingSetMB": 10.1,
+      "PrivateMemoryMB": 2.8,
+      "CPU": 0.203125
+    },
+    {
+      "ProcessName": "node_repl",
+      "Id": 9004,
+      "HandleCount": 149,
+      "ThreadCount": 14,
+      "WorkingSetMB": 9.7,
+      "PrivateMemoryMB": 2.7,
+      "CPU": 0.0625
+    },
+    {
+      "ProcessName": "node_repl",
+      "Id": 10928,
+      "HandleCount": 150,
+      "ThreadCount": 18,
+      "WorkingSetMB": 10.9,
+      "PrivateMemoryMB": 2.7,
+      "CPU": 0.046875
+    },
+    {
+      "ProcessName": "node_repl",
+      "Id": 10956,
+      "HandleCount": 147,
+      "ThreadCount": 12,
+      "WorkingSetMB": 9.6,
+      "PrivateMemoryMB": 2.3,
+      "CPU": 0.046875
+    },
+    {
+      "ProcessName": "node_repl",
+      "Id": 11388,
+      "HandleCount": 148,
+      "ThreadCount": 12,
+      "WorkingSetMB": 10.5,
+      "PrivateMemoryMB": 2.1,
+      "CPU": 0.078125
+    },
+    {
+      "ProcessName": "node_repl",
+      "Id": 11680,
+      "HandleCount": 148,
+      "ThreadCount": 14,
+      "WorkingSetMB": 10.7,
+      "PrivateMemoryMB": 2.2,
+      "CPU": 0.078125
+    },
+    {
+      "ProcessName": "node_repl",
+      "Id": 19824,
+      "HandleCount": 148,
+      "ThreadCount": 16,
+      "WorkingSetMB": 10.6,
+      "PrivateMemoryMB": 2.3,
+      "CPU": 0.046875
+    },
+    {
+      "ProcessName": "node_repl",
+      "Id": 23164,
+      "HandleCount": 147,
+      "ThreadCount": 14,
+      "WorkingSetMB": 10.9,
+      "PrivateMemoryMB": 2.3,
+      "CPU": 0.09375
+    },
+    {
+      "ProcessName": "node_repl",
+      "Id": 23492,
+      "HandleCount": 149,
+      "ThreadCount": 16,
+      "WorkingSetMB": 11.0,
+      "PrivateMemoryMB": 2.8,
+      "CPU": 0.09375
+    },
+    {
+      "ProcessName": "node_repl",
+      "Id": 25828,
+      "HandleCount": 149,
+      "ThreadCount": 16,
+      "WorkingSetMB": 10.6,
+      "PrivateMemoryMB": 2.2,
+      "CPU": 0.0625
+    },
+    {
+      "ProcessName": "node_repl",
+      "Id": 26132,
+      "HandleCount": 151,
+      "ThreadCount": 18,
+      "WorkingSetMB": 10.9,
+      "PrivateMemoryMB": 2.7,
+      "CPU": 0.03125
+    },
+    {
+      "ProcessName": "OfficeClickToRun",
+      "Id": 4908,
+      "HandleCount": 853,
+      "ThreadCount": 26,
+      "WorkingSetMB": 48.3,
+      "PrivateMemoryMB": 35.0,
+      "CPU": null
+    },
+    {
+      "ProcessName": "PhoneExperienceHost",
+      "Id": 19992,
+      "HandleCount": 3142,
+      "ThreadCount": 56,
+      "WorkingSetMB": 384.3,
+      "PrivateMemoryMB": 208.6,
+      "CPU": 2567.640625
+    },
+    {
+      "ProcessName": "PowerMgr",
+      "Id": 9928,
+      "HandleCount": 454,
+      "ThreadCount": 13,
+      "WorkingSetMB": 8.7,
+      "PrivateMemoryMB": 6.7,
+      "CPU": 23.4375
+    },
+    {
+      "ProcessName": "pwsh",
+      "Id": 26000,
+      "HandleCount": 557,
+      "ThreadCount": 24,
+      "WorkingSetMB": 85.2,
+      "PrivateMemoryMB": 26.9,
+      "CPU": 1.609375
+    },
+    {
+      "ProcessName": "pythonw",
+      "Id": 16668,
+      "HandleCount": 578,
+      "ThreadCount": 11,
+      "WorkingSetMB": 53.8,
+      "PrivateMemoryMB": 57.5,
+      "CPU": 2143.0
+    },
+    {
+      "ProcessName": "RAVBg64",
+      "Id": 5284,
+      "HandleCount": 322,
+      "ThreadCount": 4,
+      "WorkingSetMB": 17.4,
+      "PrivateMemoryMB": 5.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "RAVBg64",
+      "Id": 7296,
+      "HandleCount": 330,
+      "ThreadCount": 7,
+      "WorkingSetMB": 18.3,
+      "PrivateMemoryMB": 6.0,
+      "CPU": null
+    },
+    {
+      "ProcessName": "RAVBg64",
+      "Id": 15488,
+      "HandleCount": 326,
+      "ThreadCount": 4,
+      "WorkingSetMB": 4.2,
+      "PrivateMemoryMB": 5.9,
+      "CPU": 0.8125
+    },
+    {
+      "ProcessName": "RAVBg64",
+      "Id": 15508,
+      "HandleCount": 322,
+      "ThreadCount": 7,
+      "WorkingSetMB": 5.7,
+      "PrivateMemoryMB": 4.7,
+      "CPU": 0.796875
+    },
+    {
+      "ProcessName": "RAVCpl64",
+      "Id": 15536,
+      "HandleCount": 16176,
+      "ThreadCount": 10,
+      "WorkingSetMB": 5.3,
+      "PrivateMemoryMB": 4.9,
+      "CPU": 5.234375
+    },
+    {
+      "ProcessName": "Registry",
+      "Id": 184,
+      "HandleCount": 0,
+      "ThreadCount": 4,
+      "WorkingSetMB": 50.3,
+      "PrivateMemoryMB": 6.1,
+      "CPU": null
+    },
+    {
+      "ProcessName": "RegSrvc",
+      "Id": 5408,
+      "HandleCount": 190,
+      "ThreadCount": 2,
+      "WorkingSetMB": 12.2,
+      "PrivateMemoryMB": 2.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "RtkAudioService64",
+      "Id": 4208,
+      "HandleCount": 182,
+      "ThreadCount": 3,
+      "WorkingSetMB": 10.4,
+      "PrivateMemoryMB": 1.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "RuntimeBroker",
+      "Id": 11284,
+      "HandleCount": 794,
+      "ThreadCount": 15,
+      "WorkingSetMB": 60.6,
+      "PrivateMemoryMB": 11.9,
+      "CPU": 11.5625
+    },
+    {
+      "ProcessName": "RuntimeBroker",
+      "Id": 13540,
+      "HandleCount": 174,
+      "ThreadCount": 3,
+      "WorkingSetMB": 13.8,
+      "PrivateMemoryMB": 2.6,
+      "CPU": 0.28125
+    },
+    {
+      "ProcessName": "RuntimeBroker",
+      "Id": 16548,
+      "HandleCount": 301,
+      "ThreadCount": 4,
+      "WorkingSetMB": 24.5,
+      "PrivateMemoryMB": 5.2,
+      "CPU": 0.578125
+    },
+    {
+      "ProcessName": "RuntimeBroker",
+      "Id": 17852,
+      "HandleCount": 145,
+      "ThreadCount": 3,
+      "WorkingSetMB": 10.3,
+      "PrivateMemoryMB": 1.7,
+      "CPU": 0.296875
+    },
+    {
+      "ProcessName": "RuntimeBroker",
+      "Id": 18000,
+      "HandleCount": 245,
+      "ThreadCount": 3,
+      "WorkingSetMB": 20.0,
+      "PrivateMemoryMB": 3.1,
+      "CPU": 0.75
+    },
+    {
+      "ProcessName": "RuntimeBroker",
+      "Id": 23316,
+      "HandleCount": 645,
+      "ThreadCount": 33,
+      "WorkingSetMB": 47.3,
+      "PrivateMemoryMB": 11.3,
+      "CPU": 3.078125
+    },
+    {
+      "ProcessName": "rustdesk",
+      "Id": 5432,
+      "HandleCount": 226,
+      "ThreadCount": 5,
+      "WorkingSetMB": 18.2,
+      "PrivateMemoryMB": 4.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "rustdesk",
+      "Id": 6652,
+      "HandleCount": 399,
+      "ThreadCount": 28,
+      "WorkingSetMB": 24.8,
+      "PrivateMemoryMB": 13.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "SearchHost",
+      "Id": 8416,
+      "HandleCount": 1403,
+      "ThreadCount": 20,
+      "WorkingSetMB": 151.5,
+      "PrivateMemoryMB": 73.4,
+      "CPU": 2812.953125
+    },
+    {
+      "ProcessName": "SearchIndexer",
+      "Id": 12920,
+      "HandleCount": 972,
+      "ThreadCount": 14,
+      "WorkingSetMB": 33.1,
+      "PrivateMemoryMB": 25.6,
+      "CPU": null
+    },
+    {
+      "ProcessName": "Secure System",
+      "Id": 140,
+      "HandleCount": 0,
+      "ThreadCount": 0,
+      "WorkingSetMB": 53.5,
+      "PrivateMemoryMB": 0.2,
+      "CPU": null
+    },
+    {
+      "ProcessName": "SecurityHealthService",
+      "Id": 16776,
+      "HandleCount": 806,
+      "ThreadCount": 13,
+      "WorkingSetMB": 31.8,
+      "PrivateMemoryMB": 14.0,
+      "CPU": null
+    },
+    {
+      "ProcessName": "SecurityHealthSystray",
+      "Id": 16752,
+      "HandleCount": 183,
+      "ThreadCount": 3,
+      "WorkingSetMB": 13.2,
+      "PrivateMemoryMB": 2.0,
+      "CPU": 0.25
+    },
+    {
+      "ProcessName": "services",
+      "Id": 1252,
+      "HandleCount": 1068,
+      "ThreadCount": 21,
+      "WorkingSetMB": 20.2,
+      "PrivateMemoryMB": 8.0,
+      "CPU": null
+    },
+    {
+      "ProcessName": "SGTool",
+      "Id": 1292,
+      "HandleCount": 1047,
+      "ThreadCount": 35,
+      "WorkingSetMB": 69.1,
+      "PrivateMemoryMB": 44.4,
+      "CPU": 78.734375
+    },
+    {
+      "ProcessName": "shareSender",
+      "Id": 15696,
+      "HandleCount": 346,
+      "ThreadCount": 10,
+      "WorkingSetMB": 29.7,
+      "PrivateMemoryMB": 4.4,
+      "CPU": 0.890625
+    },
+    {
+      "ProcessName": "ShellExperienceHost",
+      "Id": 13816,
+      "HandleCount": 1111,
+      "ThreadCount": 30,
+      "WorkingSetMB": 92.2,
+      "PrivateMemoryMB": 50.1,
+      "CPU": 4.875
+    },
+    {
+      "ProcessName": "ShellHost",
+      "Id": 21196,
+      "HandleCount": 420,
+      "ThreadCount": 8,
+      "WorkingSetMB": 41.7,
+      "PrivateMemoryMB": 10.1,
+      "CPU": 0.703125
+    },
+    {
+      "ProcessName": "shtctky",
+      "Id": 4472,
+      "HandleCount": 317,
+      "ThreadCount": 9,
+      "WorkingSetMB": 21.7,
+      "PrivateMemoryMB": 8.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "sihost",
+      "Id": 9136,
+      "HandleCount": 883,
+      "ThreadCount": 15,
+      "WorkingSetMB": 49.3,
+      "PrivateMemoryMB": 8.6,
+      "CPU": 39.90625
+    },
+    {
+      "ProcessName": "smartscreen",
+      "Id": 21572,
+      "HandleCount": 181,
+      "ThreadCount": 5,
+      "WorkingSetMB": 13.1,
+      "PrivateMemoryMB": 2.2,
+      "CPU": 0.0625
+    },
+    {
+      "ProcessName": "SmartStandby",
+      "Id": 5232,
+      "HandleCount": 204,
+      "ThreadCount": 7,
+      "WorkingSetMB": 9.3,
+      "PrivateMemoryMB": 2.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "smss",
+      "Id": 716,
+      "HandleCount": 59,
+      "ThreadCount": 2,
+      "WorkingSetMB": 1.6,
+      "PrivateMemoryMB": 1.1,
+      "CPU": null
+    },
+    {
+      "ProcessName": "SogouCloud",
+      "Id": 11904,
+      "HandleCount": 1026,
+      "ThreadCount": 62,
+      "WorkingSetMB": 105.1,
+      "PrivateMemoryMB": 49.3,
+      "CPU": 98.640625
+    },
+    {
+      "ProcessName": "SogouImeBroker",
+      "Id": 9888,
+      "HandleCount": 648,
+      "ThreadCount": 15,
+      "WorkingSetMB": 60.9,
+      "PrivateMemoryMB": 34.2,
+      "CPU": 3.15625
+    },
+    {
+      "ProcessName": "SOGOUSmartAssistant",
+      "Id": 2184,
+      "HandleCount": 1570,
+      "ThreadCount": 60,
+      "WorkingSetMB": 21.4,
+      "PrivateMemoryMB": 124.8,
+      "CPU": 1649.640625
+    },
+    {
+      "ProcessName": "SOGOUSmartAssistant",
+      "Id": 7792,
+      "HandleCount": 436,
+      "ThreadCount": 16,
+      "WorkingSetMB": 23.6,
+      "PrivateMemoryMB": 49.4,
+      "CPU": 364.65625
+    },
+    {
+      "ProcessName": "splwow64",
+      "Id": 25432,
+      "HandleCount": 258,
+      "ThreadCount": 3,
+      "WorkingSetMB": 24.1,
+      "PrivateMemoryMB": 6.2,
+      "CPU": 0.578125
+    },
+    {
+      "ProcessName": "spoolsv",
+      "Id": 4604,
+      "HandleCount": 886,
+      "ThreadCount": 19,
+      "WorkingSetMB": 36.5,
+      "PrivateMemoryMB": 19.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "StartMenuExperienceHost",
+      "Id": 11144,
+      "HandleCount": 1223,
+      "ThreadCount": 34,
+      "WorkingSetMB": 160.2,
+      "PrivateMemoryMB": 91.8,
+      "CPU": 66.4375
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 1444,
+      "HandleCount": 1383,
+      "ThreadCount": 42,
+      "WorkingSetMB": 43.5,
+      "PrivateMemoryMB": 14.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 1460,
+      "HandleCount": 107,
+      "ThreadCount": 3,
+      "WorkingSetMB": 6.7,
+      "PrivateMemoryMB": 1.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 1616,
+      "HandleCount": 1690,
+      "ThreadCount": 23,
+      "WorkingSetMB": 20.6,
+      "PrivateMemoryMB": 11.0,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 1668,
+      "HandleCount": 400,
+      "ThreadCount": 7,
+      "WorkingSetMB": 13.2,
+      "PrivateMemoryMB": 3.5,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 1776,
+      "HandleCount": 207,
+      "ThreadCount": 3,
+      "WorkingSetMB": 7.5,
+      "PrivateMemoryMB": 1.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 2088,
+      "HandleCount": 180,
+      "ThreadCount": 10,
+      "WorkingSetMB": 13.3,
+      "PrivateMemoryMB": 8.6,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 2144,
+      "HandleCount": 321,
+      "ThreadCount": 13,
+      "WorkingSetMB": 15.1,
+      "PrivateMemoryMB": 8.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 2176,
+      "HandleCount": 334,
+      "ThreadCount": 10,
+      "WorkingSetMB": 21.4,
+      "PrivateMemoryMB": 3.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 2212,
+      "HandleCount": 528,
+      "ThreadCount": 19,
+      "WorkingSetMB": 19.8,
+      "PrivateMemoryMB": 6.2,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 2244,
+      "HandleCount": 277,
+      "ThreadCount": 9,
+      "WorkingSetMB": 13.6,
+      "PrivateMemoryMB": 3.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 2272,
+      "HandleCount": 292,
+      "ThreadCount": 5,
+      "WorkingSetMB": 15.0,
+      "PrivateMemoryMB": 2.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 2388,
+      "HandleCount": 408,
+      "ThreadCount": 18,
+      "WorkingSetMB": 11.3,
+      "PrivateMemoryMB": 3.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 2520,
+      "HandleCount": 384,
+      "ThreadCount": 16,
+      "WorkingSetMB": 17.6,
+      "PrivateMemoryMB": 7.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 2532,
+      "HandleCount": 351,
+      "ThreadCount": 13,
+      "WorkingSetMB": 11.7,
+      "PrivateMemoryMB": 3.0,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 2596,
+      "HandleCount": 209,
+      "ThreadCount": 7,
+      "WorkingSetMB": 13.5,
+      "PrivateMemoryMB": 2.7,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 2620,
+      "HandleCount": 262,
+      "ThreadCount": 10,
+      "WorkingSetMB": 10.4,
+      "PrivateMemoryMB": 2.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 2628,
+      "HandleCount": 199,
+      "ThreadCount": 4,
+      "WorkingSetMB": 13.1,
+      "PrivateMemoryMB": 2.6,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 2648,
+      "HandleCount": 1289,
+      "ThreadCount": 71,
+      "WorkingSetMB": 23.3,
+      "PrivateMemoryMB": 10.2,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 2860,
+      "HandleCount": 324,
+      "ThreadCount": 8,
+      "WorkingSetMB": 17.7,
+      "PrivateMemoryMB": 3.5,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 2872,
+      "HandleCount": 126,
+      "ThreadCount": 3,
+      "WorkingSetMB": 8.3,
+      "PrivateMemoryMB": 1.7,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 2924,
+      "HandleCount": 227,
+      "ThreadCount": 10,
+      "WorkingSetMB": 10.1,
+      "PrivateMemoryMB": 2.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 3028,
+      "HandleCount": 657,
+      "ThreadCount": 14,
+      "WorkingSetMB": 34.3,
+      "PrivateMemoryMB": 16.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 3196,
+      "HandleCount": 213,
+      "ThreadCount": 9,
+      "WorkingSetMB": 13.5,
+      "PrivateMemoryMB": 2.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 3212,
+      "HandleCount": 286,
+      "ThreadCount": 8,
+      "WorkingSetMB": 11.8,
+      "PrivateMemoryMB": 2.6,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 3236,
+      "HandleCount": 537,
+      "ThreadCount": 26,
+      "WorkingSetMB": 14.4,
+      "PrivateMemoryMB": 4.1,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 3268,
+      "HandleCount": 617,
+      "ThreadCount": 14,
+      "WorkingSetMB": 22.5,
+      "PrivateMemoryMB": 10.2,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 3532,
+      "HandleCount": 350,
+      "ThreadCount": 10,
+      "WorkingSetMB": 15.1,
+      "PrivateMemoryMB": 4.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 3668,
+      "HandleCount": 541,
+      "ThreadCount": 13,
+      "WorkingSetMB": 22.8,
+      "PrivateMemoryMB": 21.7,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 3688,
+      "HandleCount": 362,
+      "ThreadCount": 13,
+      "WorkingSetMB": 13.9,
+      "PrivateMemoryMB": 4.1,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 3708,
+      "HandleCount": 135,
+      "ThreadCount": 3,
+      "WorkingSetMB": 8.6,
+      "PrivateMemoryMB": 1.7,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 3744,
+      "HandleCount": 204,
+      "ThreadCount": 9,
+      "WorkingSetMB": 10.3,
+      "PrivateMemoryMB": 2.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 3776,
+      "HandleCount": 250,
+      "ThreadCount": 7,
+      "WorkingSetMB": 18.7,
+      "PrivateMemoryMB": 3.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 3784,
+      "HandleCount": 381,
+      "ThreadCount": 5,
+      "WorkingSetMB": 7.3,
+      "PrivateMemoryMB": 1.5,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 3796,
+      "HandleCount": 356,
+      "ThreadCount": 11,
+      "WorkingSetMB": 29.1,
+      "PrivateMemoryMB": 19.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 3920,
+      "HandleCount": 201,
+      "ThreadCount": 6,
+      "WorkingSetMB": 11.7,
+      "PrivateMemoryMB": 2.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 4020,
+      "HandleCount": 510,
+      "ThreadCount": 18,
+      "WorkingSetMB": 23.5,
+      "PrivateMemoryMB": 16.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 4168,
+      "HandleCount": 646,
+      "ThreadCount": 15,
+      "WorkingSetMB": 19.9,
+      "PrivateMemoryMB": 5.0,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 4180,
+      "HandleCount": 187,
+      "ThreadCount": 7,
+      "WorkingSetMB": 9.1,
+      "PrivateMemoryMB": 2.5,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 4216,
+      "HandleCount": 213,
+      "ThreadCount": 8,
+      "WorkingSetMB": 11.2,
+      "PrivateMemoryMB": 2.1,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 4264,
+      "HandleCount": 228,
+      "ThreadCount": 4,
+      "WorkingSetMB": 13.0,
+      "PrivateMemoryMB": 10.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 4320,
+      "HandleCount": 355,
+      "ThreadCount": 7,
+      "WorkingSetMB": 31.3,
+      "PrivateMemoryMB": 4.6,
+      "CPU": 1.6875
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 4372,
+      "HandleCount": 173,
+      "ThreadCount": 7,
+      "WorkingSetMB": 8.3,
+      "PrivateMemoryMB": 2.0,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 4412,
+      "HandleCount": 606,
+      "ThreadCount": 18,
+      "WorkingSetMB": 24.3,
+      "PrivateMemoryMB": 11.6,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 4488,
+      "HandleCount": 225,
+      "ThreadCount": 7,
+      "WorkingSetMB": 17.2,
+      "PrivateMemoryMB": 3.0,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 4768,
+      "HandleCount": 194,
+      "ThreadCount": 7,
+      "WorkingSetMB": 10.1,
+      "PrivateMemoryMB": 2.1,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 4824,
+      "HandleCount": 590,
+      "ThreadCount": 20,
+      "WorkingSetMB": 41.6,
+      "PrivateMemoryMB": 11.8,
+      "CPU": 8.921875
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 4860,
+      "HandleCount": 195,
+      "ThreadCount": 7,
+      "WorkingSetMB": 10.5,
+      "PrivateMemoryMB": 2.0,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 4936,
+      "HandleCount": 766,
+      "ThreadCount": 12,
+      "WorkingSetMB": 42.9,
+      "PrivateMemoryMB": 26.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 4944,
+      "HandleCount": 442,
+      "ThreadCount": 10,
+      "WorkingSetMB": 20.9,
+      "PrivateMemoryMB": 4.7,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 4968,
+      "HandleCount": 409,
+      "ThreadCount": 19,
+      "WorkingSetMB": 42.3,
+      "PrivateMemoryMB": 30.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 5008,
+      "HandleCount": 227,
+      "ThreadCount": 8,
+      "WorkingSetMB": 14.1,
+      "PrivateMemoryMB": 2.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 5032,
+      "HandleCount": 188,
+      "ThreadCount": 6,
+      "WorkingSetMB": 16.6,
+      "PrivateMemoryMB": 2.7,
+      "CPU": 3.34375
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 5208,
+      "HandleCount": 223,
+      "ThreadCount": 7,
+      "WorkingSetMB": 12.0,
+      "PrivateMemoryMB": 2.5,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 5216,
+      "HandleCount": 443,
+      "ThreadCount": 11,
+      "WorkingSetMB": 15.5,
+      "PrivateMemoryMB": 3.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 5376,
+      "HandleCount": 159,
+      "ThreadCount": 2,
+      "WorkingSetMB": 8.5,
+      "PrivateMemoryMB": 1.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 5528,
+      "HandleCount": 920,
+      "ThreadCount": 17,
+      "WorkingSetMB": 22.6,
+      "PrivateMemoryMB": 8.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 5552,
+      "HandleCount": 149,
+      "ThreadCount": 3,
+      "WorkingSetMB": 6.9,
+      "PrivateMemoryMB": 1.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 5956,
+      "HandleCount": 481,
+      "ThreadCount": 17,
+      "WorkingSetMB": 27.0,
+      "PrivateMemoryMB": 5.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 6004,
+      "HandleCount": 268,
+      "ThreadCount": 9,
+      "WorkingSetMB": 16.6,
+      "PrivateMemoryMB": 7.6,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 6028,
+      "HandleCount": 324,
+      "ThreadCount": 3,
+      "WorkingSetMB": 18.7,
+      "PrivateMemoryMB": 3.1,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 6164,
+      "HandleCount": 279,
+      "ThreadCount": 7,
+      "WorkingSetMB": 18.1,
+      "PrivateMemoryMB": 3.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 7256,
+      "HandleCount": 134,
+      "ThreadCount": 4,
+      "WorkingSetMB": 9.2,
+      "PrivateMemoryMB": 1.7,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 8096,
+      "HandleCount": 146,
+      "ThreadCount": 4,
+      "WorkingSetMB": 10.9,
+      "PrivateMemoryMB": 2.2,
+      "CPU": 0.3125
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 8356,
+      "HandleCount": 445,
+      "ThreadCount": 15,
+      "WorkingSetMB": 16.5,
+      "PrivateMemoryMB": 3.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 8636,
+      "HandleCount": 552,
+      "ThreadCount": 10,
+      "WorkingSetMB": 27.2,
+      "PrivateMemoryMB": 7.5,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 8820,
+      "HandleCount": 133,
+      "ThreadCount": 3,
+      "WorkingSetMB": 9.6,
+      "PrivateMemoryMB": 1.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 9048,
+      "HandleCount": 278,
+      "ThreadCount": 15,
+      "WorkingSetMB": 16.8,
+      "PrivateMemoryMB": 3.7,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 9544,
+      "HandleCount": 716,
+      "ThreadCount": 13,
+      "WorkingSetMB": 46.7,
+      "PrivateMemoryMB": 10.6,
+      "CPU": 6.765625
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 9576,
+      "HandleCount": 370,
+      "ThreadCount": 12,
+      "WorkingSetMB": 28.8,
+      "PrivateMemoryMB": 6.0,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 10192,
+      "HandleCount": 195,
+      "ThreadCount": 6,
+      "WorkingSetMB": 12.8,
+      "PrivateMemoryMB": 6.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 10220,
+      "HandleCount": 437,
+      "ThreadCount": 18,
+      "WorkingSetMB": 23.6,
+      "PrivateMemoryMB": 5.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 10228,
+      "HandleCount": 268,
+      "ThreadCount": 12,
+      "WorkingSetMB": 11.5,
+      "PrivateMemoryMB": 2.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 11240,
+      "HandleCount": 153,
+      "ThreadCount": 4,
+      "WorkingSetMB": 14.5,
+      "PrivateMemoryMB": 2.0,
+      "CPU": 0.21875
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 11312,
+      "HandleCount": 327,
+      "ThreadCount": 5,
+      "WorkingSetMB": 23.8,
+      "PrivateMemoryMB": 4.2,
+      "CPU": 0.78125
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 11476,
+      "HandleCount": 120,
+      "ThreadCount": 4,
+      "WorkingSetMB": 6.8,
+      "PrivateMemoryMB": 1.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 12604,
+      "HandleCount": 477,
+      "ThreadCount": 10,
+      "WorkingSetMB": 27.3,
+      "PrivateMemoryMB": 5.7,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 15196,
+      "HandleCount": 210,
+      "ThreadCount": 6,
+      "WorkingSetMB": 17.7,
+      "PrivateMemoryMB": 2.7,
+      "CPU": 1.109375
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 15340,
+      "HandleCount": 233,
+      "ThreadCount": 4,
+      "WorkingSetMB": 16.7,
+      "PrivateMemoryMB": 3.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 16524,
+      "HandleCount": 416,
+      "ThreadCount": 15,
+      "WorkingSetMB": 23.8,
+      "PrivateMemoryMB": 9.2,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 17468,
+      "HandleCount": 250,
+      "ThreadCount": 9,
+      "WorkingSetMB": 10.2,
+      "PrivateMemoryMB": 2.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 17608,
+      "HandleCount": 598,
+      "ThreadCount": 8,
+      "WorkingSetMB": 42.4,
+      "PrivateMemoryMB": 9.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 17816,
+      "HandleCount": 334,
+      "ThreadCount": 9,
+      "WorkingSetMB": 19.7,
+      "PrivateMemoryMB": 3.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 17832,
+      "HandleCount": 351,
+      "ThreadCount": 5,
+      "WorkingSetMB": 19.7,
+      "PrivateMemoryMB": 4.8,
+      "CPU": 0.984375
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 18328,
+      "HandleCount": 256,
+      "ThreadCount": 6,
+      "WorkingSetMB": 20.4,
+      "PrivateMemoryMB": 10.7,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 18552,
+      "HandleCount": 212,
+      "ThreadCount": 5,
+      "WorkingSetMB": 10.2,
+      "PrivateMemoryMB": 2.0,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 18656,
+      "HandleCount": 225,
+      "ThreadCount": 13,
+      "WorkingSetMB": 22.9,
+      "PrivateMemoryMB": 11.6,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 18688,
+      "HandleCount": 220,
+      "ThreadCount": 9,
+      "WorkingSetMB": 12.9,
+      "PrivateMemoryMB": 3.1,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 18868,
+      "HandleCount": 174,
+      "ThreadCount": 8,
+      "WorkingSetMB": 9.5,
+      "PrivateMemoryMB": 2.1,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 19052,
+      "HandleCount": 533,
+      "ThreadCount": 15,
+      "WorkingSetMB": 28.1,
+      "PrivateMemoryMB": 9.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 19296,
+      "HandleCount": 543,
+      "ThreadCount": 17,
+      "WorkingSetMB": 48.8,
+      "PrivateMemoryMB": 15.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 20124,
+      "HandleCount": 114,
+      "ThreadCount": 2,
+      "WorkingSetMB": 7.8,
+      "PrivateMemoryMB": 1.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 21864,
+      "HandleCount": 513,
+      "ThreadCount": 19,
+      "WorkingSetMB": 25.6,
+      "PrivateMemoryMB": 10.2,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 22180,
+      "HandleCount": 256,
+      "ThreadCount": 4,
+      "WorkingSetMB": 12.3,
+      "PrivateMemoryMB": 2.7,
+      "CPU": null
+    },
+    {
+      "ProcessName": "svchost",
+      "Id": 25260,
+      "HandleCount": 204,
+      "ThreadCount": 28,
+      "WorkingSetMB": 15.1,
+      "PrivateMemoryMB": 5.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "SynTPEnh",
+      "Id": 10028,
+      "HandleCount": 824,
+      "ThreadCount": 13,
+      "WorkingSetMB": 35.5,
+      "PrivateMemoryMB": 9.2,
+      "CPU": 519.65625
+    },
+    {
+      "ProcessName": "SynTPEnhService",
+      "Id": 5520,
+      "HandleCount": 323,
+      "ThreadCount": 8,
+      "WorkingSetMB": 12.3,
+      "PrivateMemoryMB": 2.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "SynTPHelper",
+      "Id": 4420,
+      "HandleCount": 93,
+      "ThreadCount": 1,
+      "WorkingSetMB": 7.1,
+      "PrivateMemoryMB": 1.2,
+      "CPU": 0.109375
+    },
+    {
+      "ProcessName": "System",
+      "Id": 4,
+      "HandleCount": 7786,
+      "ThreadCount": 331,
+      "WorkingSetMB": 0.2,
+      "PrivateMemoryMB": 0.0,
+      "CPU": null
+    },
+    {
+      "ProcessName": "SystemSettings",
+      "Id": 23760,
+      "HandleCount": 1419,
+      "ThreadCount": 42,
+      "WorkingSetMB": 3.0,
+      "PrivateMemoryMB": 81.6,
+      "CPU": 8.84375
+    },
+    {
+      "ProcessName": "taskhostw",
+      "Id": 9716,
+      "HandleCount": 318,
+      "ThreadCount": 9,
+      "WorkingSetMB": 21.4,
+      "PrivateMemoryMB": 6.4,
+      "CPU": 6.40625
+    },
+    {
+      "ProcessName": "tbtsvc",
+      "Id": 6632,
+      "HandleCount": 209,
+      "ThreadCount": 5,
+      "WorkingSetMB": 12.1,
+      "PrivateMemoryMB": 2.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "TextInputHost",
+      "Id": 14060,
+      "HandleCount": 1063,
+      "ThreadCount": 26,
+      "WorkingSetMB": 85.7,
+      "PrivateMemoryMB": 23.9,
+      "CPU": 27.25
+    },
+    {
+      "ProcessName": "Thunderbolt",
+      "Id": 9432,
+      "HandleCount": 429,
+      "ThreadCount": 9,
+      "WorkingSetMB": 5.4,
+      "PrivateMemoryMB": 25.6,
+      "CPU": 2.78125
+    },
+    {
+      "ProcessName": "tphkload",
+      "Id": 6112,
+      "HandleCount": 349,
+      "ThreadCount": 10,
+      "WorkingSetMB": 22.9,
+      "PrivateMemoryMB": 8.7,
+      "CPU": null
+    },
+    {
+      "ProcessName": "tposd",
+      "Id": 8972,
+      "HandleCount": 166,
+      "ThreadCount": 8,
+      "WorkingSetMB": 10.0,
+      "PrivateMemoryMB": 1.8,
+      "CPU": 1.609375
+    },
+    {
+      "ProcessName": "unsecapp",
+      "Id": 7340,
+      "HandleCount": 143,
+      "ThreadCount": 3,
+      "WorkingSetMB": 10.6,
+      "PrivateMemoryMB": 1.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "UserOOBEBroker",
+      "Id": 15540,
+      "HandleCount": 139,
+      "ThreadCount": 1,
+      "WorkingSetMB": 10.7,
+      "PrivateMemoryMB": 1.8,
+      "CPU": 0.125
+    },
+    {
+      "ProcessName": "vmcompute",
+      "Id": 4736,
+      "HandleCount": 166,
+      "ThreadCount": 3,
+      "WorkingSetMB": 12.5,
+      "PrivateMemoryMB": 2.1,
+      "CPU": null
+    },
+    {
+      "ProcessName": "vmms",
+      "Id": 3412,
+      "HandleCount": 605,
+      "ThreadCount": 12,
+      "WorkingSetMB": 37.3,
+      "PrivateMemoryMB": 41.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "WeChatAppEx",
+      "Id": 2264,
+      "HandleCount": 452,
+      "ThreadCount": 17,
+      "WorkingSetMB": 127.0,
+      "PrivateMemoryMB": 127.3,
+      "CPU": 88.34375
+    },
+    {
+      "ProcessName": "WeChatAppEx",
+      "Id": 6612,
+      "HandleCount": 603,
+      "ThreadCount": 38,
+      "WorkingSetMB": 89.1,
+      "PrivateMemoryMB": 157.4,
+      "CPU": 7.078125
+    },
+    {
+      "ProcessName": "WeChatAppEx",
+      "Id": 7400,
+      "HandleCount": 1687,
+      "ThreadCount": 59,
+      "WorkingSetMB": 186.7,
+      "PrivateMemoryMB": 188.1,
+      "CPU": 2362.171875
+    },
+    {
+      "ProcessName": "WeChatAppEx",
+      "Id": 13632,
+      "HandleCount": 426,
+      "ThreadCount": 16,
+      "WorkingSetMB": 107.8,
+      "PrivateMemoryMB": 92.6,
+      "CPU": 9.703125
+    },
+    {
+      "ProcessName": "WeChatAppEx",
+      "Id": 18884,
+      "HandleCount": 757,
+      "ThreadCount": 19,
+      "WorkingSetMB": 118.6,
+      "PrivateMemoryMB": 104.2,
+      "CPU": 22.59375
+    },
+    {
+      "ProcessName": "WeChatAppEx",
+      "Id": 20528,
+      "HandleCount": 448,
+      "ThreadCount": 20,
+      "WorkingSetMB": 39.7,
+      "PrivateMemoryMB": 21.7,
+      "CPU": 4.234375
+    },
+    {
+      "ProcessName": "WeChatAppEx",
+      "Id": 21740,
+      "HandleCount": 539,
+      "ThreadCount": 23,
+      "WorkingSetMB": 48.9,
+      "PrivateMemoryMB": 23.1,
+      "CPU": 11.125
+    },
+    {
+      "ProcessName": "WeChatAppEx",
+      "Id": 22196,
+      "HandleCount": 331,
+      "ThreadCount": 11,
+      "WorkingSetMB": 34.9,
+      "PrivateMemoryMB": 24.8,
+      "CPU": 0.40625
+    },
+    {
+      "ProcessName": "WeChatAppEx",
+      "Id": 24200,
+      "HandleCount": 558,
+      "ThreadCount": 24,
+      "WorkingSetMB": 152.9,
+      "PrivateMemoryMB": 108.0,
+      "CPU": 3.96875
+    },
+    {
+      "ProcessName": "Weixin",
+      "Id": 15584,
+      "HandleCount": 220,
+      "ThreadCount": 8,
+      "WorkingSetMB": 18.9,
+      "PrivateMemoryMB": 6.0,
+      "CPU": 1.671875
+    },
+    {
+      "ProcessName": "Weixin",
+      "Id": 19880,
+      "HandleCount": 239,
+      "ThreadCount": 21,
+      "WorkingSetMB": 82.4,
+      "PrivateMemoryMB": 90.3,
+      "CPU": 22.078125
+    },
+    {
+      "ProcessName": "Weixin",
+      "Id": 20848,
+      "HandleCount": 481,
+      "ThreadCount": 25,
+      "WorkingSetMB": 33.4,
+      "PrivateMemoryMB": 22.3,
+      "CPU": 13.359375
+    },
+    {
+      "ProcessName": "Weixin",
+      "Id": 22676,
+      "HandleCount": 2189,
+      "ThreadCount": 136,
+      "WorkingSetMB": 471.9,
+      "PrivateMemoryMB": 355.5,
+      "CPU": 3447.9375
+    },
+    {
+      "ProcessName": "Weixin",
+      "Id": 23240,
+      "HandleCount": 231,
+      "ThreadCount": 13,
+      "WorkingSetMB": 18.6,
+      "PrivateMemoryMB": 15.9,
+      "CPU": 9.046875
+    },
+    {
+      "ProcessName": "Widgets",
+      "Id": 10868,
+      "HandleCount": 1293,
+      "ThreadCount": 31,
+      "WorkingSetMB": 101.3,
+      "PrivateMemoryMB": 47.1,
+      "CPU": 1985.328125
+    },
+    {
+      "ProcessName": "WidgetService",
+      "Id": 11808,
+      "HandleCount": 357,
+      "ThreadCount": 6,
+      "WorkingSetMB": 25.8,
+      "PrivateMemoryMB": 5.4,
+      "CPU": 2.03125
+    },
+    {
+      "ProcessName": "wininit",
+      "Id": 1120,
+      "HandleCount": 167,
+      "ThreadCount": 1,
+      "WorkingSetMB": 8.7,
+      "PrivateMemoryMB": 1.6,
+      "CPU": null
+    },
+    {
+      "ProcessName": "winlogon",
+      "Id": 1228,
+      "HandleCount": 299,
+      "ThreadCount": 6,
+      "WorkingSetMB": 17.2,
+      "PrivateMemoryMB": 2.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "WmiApSrv",
+      "Id": 24320,
+      "HandleCount": 185,
+      "ThreadCount": 8,
+      "WorkingSetMB": 12.2,
+      "PrivateMemoryMB": 2.3,
+      "CPU": null
+    },
+    {
+      "ProcessName": "WmiPrvSE",
+      "Id": 6040,
+      "HandleCount": 507,
+      "ThreadCount": 16,
+      "WorkingSetMB": 59.8,
+      "PrivateMemoryMB": 43.6,
+      "CPU": null
+    },
+    {
+      "ProcessName": "WmiPrvSE",
+      "Id": 23684,
+      "HandleCount": 190,
+      "ThreadCount": 7,
+      "WorkingSetMB": 13.9,
+      "PrivateMemoryMB": 2.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "WMIRegistrationService",
+      "Id": 5668,
+      "HandleCount": 268,
+      "ThreadCount": 2,
+      "WorkingSetMB": 14.2,
+      "PrivateMemoryMB": 2.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "wslservice",
+      "Id": 5808,
+      "HandleCount": 517,
+      "ThreadCount": 14,
+      "WorkingSetMB": 27.5,
+      "PrivateMemoryMB": 6.8,
+      "CPU": null
+    },
+    {
+      "ProcessName": "WUDFHost",
+      "Id": 1520,
+      "HandleCount": 330,
+      "ThreadCount": 13,
+      "WorkingSetMB": 20.4,
+      "PrivateMemoryMB": 6.4,
+      "CPU": null
+    },
+    {
+      "ProcessName": "WUDFHost",
+      "Id": 1720,
+      "HandleCount": 315,
+      "ThreadCount": 10,
+      "WorkingSetMB": 13.3,
+      "PrivateMemoryMB": 2.9,
+      "CPU": null
+    },
+    {
+      "ProcessName": "WUDFHost",
+      "Id": 1900,
+      "HandleCount": 224,
+      "ThreadCount": 5,
+      "WorkingSetMB": 6.8,
+      "PrivateMemoryMB": 1.7,
+      "CPU": null
+    },
+    {
+      "ProcessName": "WUDFHost",
+      "Id": 1956,
+      "HandleCount": 218,
+      "ThreadCount": 5,
+      "WorkingSetMB": 7.7,
+      "PrivateMemoryMB": 3.6,
+      "CPU": null
+    },
+    {
+      "ProcessName": "WUDFHost",
+      "Id": 3628,
+      "HandleCount": 404,
+      "ThreadCount": 10,
+      "WorkingSetMB": 12.4,
+      "PrivateMemoryMB": 2.9,
+      "CPU": null
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "IsAdmin": true,
+  "FreeBeforeGB": 15.62,
+  "FreeAfterGB": 23.13,
+  "FreedGB": 7.51,
+  "Results": [
+    {
+      "Name": "WeChat roaming data",
+      "Success": true,
+      "Detail": "Redirected 1.71 GB to D:\\AppData\\Tencent\\xwechat"
+    },
+    {
+      "Name": "WeCom roaming data",
+      "Success": true,
+      "Detail": "Redirected 1.04 GB to D:\\AppData\\Tencent\\WXWork"
+    },
+    {
+      "Name": "LarkShell data",
+      "Success": true,
+      "Detail": "Redirected 1.24 GB to D:\\AppData\\LarkShell"
+    },
+    {
+      "Name": "WorkBuddy updater cache",
+      "Success": true,
+      "Detail": "Redirected 0.39 GB to D:\\Cache\\AppUpdaters\\WorkBuddy"
+    },
+    {
+      "Name": "Obsidian updater cache",
+      "Success": true,
+      "Detail": "Redirected 0.28 GB to D:\\Cache\\AppUpdaters\\Obsidian"
+    },
+    {
+      "Name": "Electron cache",
+      "Success": true,
+      "Detail": "Redirected 0.26 GB to D:\\Cache\\Electron"
+    },
+    {
+      "Name": "GitKraken CLI",
+      "Success": true,
+      "Detail": "Redirected 0.25 GB to D:\\Apps\\GitKrakenCLI"
+    },
+    {
+      "Name": "uv cache",
+      "Success": true,
+      "Detail": "Redirected 0.35 GB to D:\\Cache\\uv"
+    },
+    {
+      "Name": "node-gyp cache",
+      "Success": true,
+      "Detail": "Redirected 0.12 GB to D:\\Cache\\node-gyp"
+    },
+    {
+      "Name": "pnpm cache",
+      "Success": true,
+      "Detail": "Redirected 0.06 GB to D:\\Cache\\pnpm"
+    },
+    {
+      "Name": "Python runtime",
+      "Success": true,
+      "Detail": "Redirected 1.65 GB to D:\\Dev\\Python"
+    },
+    {
+      "Name": "Browser cache policy",
+      "Success": true,
+      "Detail": "Chrome and Edge disk caches point to D:\\Cache after browser restart"
+    }
+  ]
+}
